@@ -3924,6 +3924,24 @@
       "date": "2025-06-10",
       "file": "data/images/mxpf41a5u36dwf.webp",
       "type": "image/webp"
+    },
+    {
+      "id": "mxpf5j9hq7gep2",
+      "name": "Fundamentos de la Información Financiera y Contable",
+      "category": "Certificados",
+      "institution": "Coursera Cursos",
+      "date": "2025-03-31",
+      "file": "data/images/mxpf5j9hq7gep2.webp",
+      "type": "image/webp"
+    },
+    {
+      "id": "mxpf5mjby07pif",
+      "name": "Fundamentos de Derecho Mercantil Internacional",
+      "category": "Certificados",
+      "institution": "Coursera Cursos",
+      "date": "2026-12-11",
+      "file": "data/images/mxpf5mjby07pif.webp",
+      "type": "image/webp"
     }
   ]
 }
